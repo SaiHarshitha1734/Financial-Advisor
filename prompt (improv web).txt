@@ -1,0 +1,417 @@
+Navigation Fix for Existing Pages
+
+The recently implemented Archive and Home navigation features are working correctly, but they have unintentionally broken the navigation behavior of the existing application.
+
+Please fix the navigation while preserving all current functionality, UI, styling, logic, and data persistence.
+
+--------------------------------------------------------------------------------
+CURRENT ISSUE
+--------------------------------------------------------------------------------
+
+Whenever I click:
+
+- Financial Health
+- Insights
+- Goals
+- Archive
+
+the application is opening a new page/view and displaying the Upload Documents screen instead of navigating to the intended section.
+
+This behavior is incorrect.
+
+--------------------------------------------------------------------------------
+EXPECTED BEHAVIOR
+--------------------------------------------------------------------------------
+
+The original navigation behavior for Financial Health, Insights, and Goals must remain exactly as it was before the Archive feature was added.
+
+When the user clicks:
+
+- Financial Health
+- Insights
+- Goals
+
+the application should simply navigate to those respective sections/pages of the application.
+
+It must NOT:
+
+- Redirect to Upload Documents
+- Reset the active page
+- Open a new window
+- Open a new view containing the Upload screen
+- Create a new application session
+
+The user should remain within the existing application flow.
+
+--------------------------------------------------------------------------------
+HOME BUTTON BEHAVIOR
+--------------------------------------------------------------------------------
+
+Only the following elements should navigate back to the Upload Documents screen:
+
+- Ledgerwise Logo
+- Ledgerwise Brand Name
+
+These two elements alone should act as the application's Home button.
+
+No other navigation item should trigger this behavior.
+
+--------------------------------------------------------------------------------
+ARCHIVE TAB BEHAVIOR
+--------------------------------------------------------------------------------
+
+The Archive tab should behave exactly like the other navigation tabs.
+
+When Archive is clicked:
+
+- Open the Archive view/page
+- Display archived users and their history
+- Preserve application state
+- Stay inside the same application session
+
+It must NOT:
+
+- Redirect to Upload Documents
+- Open a new application instance
+- Open a new browser window
+- Reload the app unnecessarily
+
+Archive should function as a normal navigation destination, just like Financial Health, Insights, and Goals.
+
+Navigation should only change the active view and should never reset stored data.
+
+--------------------------------------------------------------------------------
+DESIRED NAVIGATION FLOW
+--------------------------------------------------------------------------------
+
+✅ Click Ledgerwise Logo → Upload Documents Page
+
+✅ Click Ledgerwise Text → Upload Documents Page
+
+✅ Click Financial Health → Financial Health Section/Page
+
+✅ Click Insights → Insights Section/Page
+
+✅ Click Goals → Goals Section/Page
+
+✅ Click Archive → Page
+
+❌ No navigation item except the Ledgerwise logo/name should redirect to Upload Documents.
+
+❌ No navigation item should open a new window or restart the application.
+
+--------------------------------------------------------------------------------
+IMPLEMENTATION REQUIREMENT
+--------------------------------------------------------------------------------
+
+Review the recent navigation changes and identify where the Upload Documents page is being triggered incorrectly.
+
+Refactor the routing/navigation logic so that:
+
+- Existing navigation behavior is restored.
+- Archive behaves as a standard navigation tab.
+- Home navigation remains exclusive to the Ledgerwise logo and brand name.
+- Session state remains intact during navigation.
+- No UI, design, layout, styling, calculations, or existing functionality are changed.
+
+The end result should be a clean navigation system where each navigation item opens its intended destination without redirecting users back to the Upload Documents screen.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Navigation & Archive Enhancement
+
+I want to enhance my existing Streamlit Financial Advisor application without changing any existing functionality, business logic, dashboard structure, page layouts, color palette, styling, charts, cards, or user experience that already exists.
+
+Everything currently working should continue to work exactly as it does today. These are additional capabilities that should integrate seamlessly into the current system.
+
+--------------------------------------------------------------------------------
+HOME NAVIGATION BEHAVIOR
+--------------------------------------------------------------------------------
+
+The Ledgerwise logo and the "Ledgerwise" text displayed in the navigation bar/header should behave as a Home button.
+
+Requirements:
+
+- Clicking the Ledgerwise logo should navigate to the Upload Documents screen.
+- Clicking the "Ledgerwise" text should also navigate to the Upload Documents screen.
+- This must work from anywhere in the application.
+- Navigation should be seamless and instant.
+- Returning to the Upload Documents screen must NOT reset application state.
+- Previously uploaded files, generated analyses, goals, recommendations, and user information should remain available in session state.
+- This should function purely as navigation and never as a reset action.
+
+Expected Behavior:
+
+1. User is viewing any page.
+2. User clicks the Ledgerwise logo or brand name.
+3. Application returns to Upload Documents screen.
+4. All previously generated information remains stored.
+5. User can continue working without losing data.
+
+--------------------------------------------------------------------------------
+USER PROFILE ENTRY ON START PAGE
+--------------------------------------------------------------------------------
+
+On the Upload Documents screen, add a simple user name input field before documents are uploaded.
+
+Example:
+
+Name:
+[________________]
+
+Purpose:
+
+The application should identify and organize data by user.
+
+A user enters their name before uploading financial documents.
+
+This name becomes the primary identifier for preserving their financial journey and historical records.
+
+--------------------------------------------------------------------------------
+NEW NAVIGATION TAB: ARCHIVE
+--------------------------------------------------------------------------------
+
+Add a new navigation tab alongside the existing navigation options.
+
+Tab Name:
+
+Archive
+
+This should visually match the existing navigation bar and blend naturally into the current design.
+
+Do not redesign the navigation bar.
+
+--------------------------------------------------------------------------------
+ARCHIVE PURPOSE
+--------------------------------------------------------------------------------
+
+The Archive page should act as a historical repository for all users and their financial activity within the application.
+
+The Archive should store and display historical information including:
+
+- User name
+- Uploaded financial documents
+- Generated financial health scores
+- Financial summaries
+- Goal history
+- Goal updates
+- Goal progress snapshots
+- Goal completion information
+- Recommendation history
+- Analysis history
+- Upload timestamps
+- Creation timestamps
+
+Think of it as a financial journey timeline for every user who has used the application.
+
+--------------------------------------------------------------------------------
+USER HISTORY STORAGE
+--------------------------------------------------------------------------------
+
+Once a user enters their name and uploads data for the first time:
+
+Create a persistent user record.
+
+Each user's record should contain:
+
+User Profile:
+- Name
+- First upload date
+- Last activity date
+
+Financial History:
+- Uploaded documents
+- Analysis results
+- Financial health metrics
+- AI-generated recommendations
+
+Goal History:
+- Created goals
+- Edited goals
+- Deleted goals (optional as audit entries)
+- Archived goals
+- Goal progress records
+- Target changes
+- Completion status
+
+The application should continuously update the user's historical profile over time.
+
+--------------------------------------------------------------------------------
+ARCHIVE USER LIST
+--------------------------------------------------------------------------------
+
+Inside Archive, display all saved users.
+
+Example:
+
+Users
+
+👤 Sai Harshitha
+👤 John
+👤 Priya
+👤 Rahul
+
+Each user should be shown as a card or list item.
+
+Display:
+
+- User Name
+- Number of Uploaded Files
+- Number of Goals Created
+- Financial Health Score
+- Last Active Date
+
+--------------------------------------------------------------------------------
+VIEWING USER HISTORY
+--------------------------------------------------------------------------------
+
+When a user record is selected:
+
+Show their complete history.
+
+Examples:
+
+Profile Summary
+Financial Health Timeline
+Upload History
+Analysis History
+Goal History
+Goal Achievement Timeline
+Recommendation History
+
+The information should be organized and easy to browse.
+
+--------------------------------------------------------------------------------
+GOAL HISTORY IN ARCHIVE
+--------------------------------------------------------------------------------
+
+For each user, display all goals ever created.
+
+Example:
+
+Goals
+
+🚗 Buy a Car
+🏠 House Down Payment
+✈ Europe Trip
+💰 Emergency Fund
+
+Selecting a goal should show:
+
+- Goal name
+- Creation date
+- Target amount
+- Completion target date
+- Progress history
+- Health score history
+- Changes made over time
+- Current status
+
+Examples:
+
+Active
+Completed
+Archived
+Deleted
+
+This allows users to revisit any previously created goal and understand how it evolved.
+
+--------------------------------------------------------------------------------
+DATA PERSISTENCE
+--------------------------------------------------------------------------------
+
+Going back to the Upload Documents screen should never delete Archive information.
+
+Closing and reopening pages should not remove historical records.
+
+Archive data should persist through the application's existing persistence mechanism.
+
+The Archive should act as a permanent historical record until explicitly deleted.
+
+--------------------------------------------------------------------------------
+DELETE USER FUNCTIONALITY
+--------------------------------------------------------------------------------
+
+Each user entry in Archive should have a Delete button.
+
+Example:
+
+👤 Sai Harshitha
+
+[View History] [Delete]
+
+When Delete is pressed:
+
+Display a confirmation dialog.
+
+Example:
+
+"Are you sure you want to permanently delete this user's archived history?"
+
+Options:
+
+Cancel
+Delete
+
+If confirmed:
+
+- Remove the user record.
+- Remove associated archive history.
+- Remove stored goals.
+- Remove stored analysis history.
+- Remove uploaded document records.
+
+This deletion should affect only the selected user.
+
+Other users must remain unaffected.
+
+--------------------------------------------------------------------------------
+IMPORTANT IMPLEMENTATION RULES
+--------------------------------------------------------------------------------
+
+Do NOT change:
+
+- Existing dashboard layout
+- Existing design language
+- Existing colors
+- Existing typography
+- Existing animations
+- Existing navigation structure
+- Existing goal calculations
+- Existing AI functionality
+- Existing analysis logic
+
+Only add:
+
+1. Logo/Home navigation functionality.
+2. User name capture on Upload page.
+3. Archive navigation tab.
+4. User historical data storage.
+5. Goal history storage.
+6. Archive viewing system.
+7. User deletion capability.
+
+The final implementation should feel like a natural extension of the current Ledgerwise application and should not disrupt any existing functionality or UI behavior.

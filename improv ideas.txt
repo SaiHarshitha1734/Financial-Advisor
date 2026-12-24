@@ -1,0 +1,102 @@
+financial intelligence taking data and stirubg ut ub abd ysubg the data u send it makes an analysis of all my portfolio based on my spendings...makes layers by which it makes predictions on how good or bad u will be financially..so u will know where u stand financially (low or high)..uses RAG 
+
+The project uses these technologies:
+
+Technology	Used for
+Python 3.13	Main programming language
+Streamlit	Web interface, file upload, dashboard, charts, chatbot UI
+Pandas	Transaction data processing, grouping, monthly cash-flow calculations
+Plotly Express	Spending pie chart and income/expense area chart
+LangGraph	Orchestrates the finance workflow: parsing → categorization → profiling          → risks → goals → retrieval → report
+LangChain	LLM integration and prompt/model abstractions
+langchain-google-genai	Connects the application to Gemini
+Gemini API	Generates financial summaries and chatbot responses
+ChromaDB	Stores and searches financial knowledge-base embeddings
+SHA-256 hashing	Creates deterministic local token embeddings for knowledge retrieval
+NumPy	Declared numerical-processing dependency
+python-dotenv	Loads API keys and configuration from .env
+LangSmith	Optional tracing and observability through environment settings
+CSV	Input format for uploaded financial transactions
+Markdown	Financial knowledge-base documents in data
+unittest	Automated tests
+
+
+Agent	File	Purpose
+Transaction Parser	transaction_parser.py	Reads and validates uploaded CSV transactions
+Expense Categorizer	expense_categorizer.py	Categorizes transactions such as Food, Shopping, Housing, and Subscriptions
+Financial Profile	financial_profile.py	Calculates income, expenses, savings, savings rate, and expense ratio
+Risk Detector	risk_detector.py	Detects risks such as low savings, high shopping spending, subscription creep, and missing investments
+Goal Planner	goal_planner.py	Calculates required monthly savings, goal gap, and goal status
+Retriever Agent	retriever_agent.py	Searches the local financial knowledge base using ChromaDB embeddings
+Advisor Agent	advisor_agent.py	Builds prompts, calls Gemini, generates the AI summary, handles response formatting, and logs token usage
+
+
+
+
+
+
+
+
+
+u only said i should explain in such a way tht he wont ask questios
+
+
+
+
+CHANGES:
+
+1. when i click on the Ledgerwise logo or the word 'Ledgerwise' on the navigation bar, it should take me back to the upload document screen
+
+
+3. There should be an option somewhere on the side to modify my goal, duration, money...like its shown on the main landing page...so that i can modify my goals at any time and the analysis changes accordingly...it should appear as a button click option or three dashes side bar (whatever is conveinient according to the streamlit ui and doesn't change the ui), so that when i click on that button, a small box slides into view (only a bit so that it doesn't cover up the whole screen at the right side corner) where the goal analysis preview will be there... and when the button is pressed again or the cross arrow on the top right corner of the preview box is clicked, it slides out of view back to where it came from...and this button shouldn't disappear once it is clicked...it should be present as long as the website is live. And this option will ofcourse need to make changes to the financial analysis accordingly.  Goals should be saved as history... so i can add or delete any goals...and if i click on any of the past goals, the page should change the financial analysis accordingly
+
+4. Option to add in more data for the transaction
+
+
+6. any custom questions that users could ask
+
+7. in the risk center, there is a 'review this signal in your next money session' what happens when u click on the arrow
+
+8. calendar on which if i click on a particular date, it analyses the data i provided and tells me where all i spent money and for what
+
+9. i should remove the '
+
+
+
+
+
+
+
+
+
+i have some text modifications for u to do on the landing page when the project runs...dont make any other functionalities or ui...just modify the text as per the following instructions:
+
+1.  Transform transactions into financial intelligence. -> Know where your money goes. Plan where it should take you. (highlight plan where it should take you in that color u used for 'financial intelligence')
+
+2. A calm, intelligent read on where your money is going, what it is building, and what deserves your attention next. -> Look beyond balances and budgets. Gain a thoughtful understanding of where your money is going, what it's creating, and how to move closer to the goals that matter most.
+
+3. PRIVATE FINANCIAL INTELLIGENCE -> PERSONAL FINANCIAL INSIGHT ENGINE
+
+4. Upload a statement to begin -> Unlock your financial story
+
+5. Start your read -> Analyze My Finances
+
+6. YOUR MONEY, MADE LEGIBLE -> YOUR MONEY, DECODED
+
+7. Remove the green dot and local-first from the navigation bar and private by design beside the 'start your read' button altogether
+
+8. Upload CSV -> Upload Data, Analyze -> Discover Patterns, Understand -> Achieve Goals and put spacing between the points according to the UI 
+
+And remember...dont hallucinate or change the functionality or ui 
+ 
+
+
+
+
+
+
+
+
+
+
+

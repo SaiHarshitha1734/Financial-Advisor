@@ -1,0 +1,134 @@
+Date,Description,Amount,Type
+01-01-2026,Salary,78000,Credit
+01-01-2026,Rent,-18000,Debit
+02-01-2026,BigBasket,-2116,Debit
+03-01-2026,Swiggy,-416,Debit
+04-01-2026,Uber,-286,Debit
+05-01-2026,Netflix,-649,Debit
+06-01-2026,Amazon,-2316,Debit
+07-01-2026,Petrol,-2116,Debit
+08-01-2026,Starbucks,-266,Debit
+10-01-2026,Shopping Mall,-6116,Debit
+12-01-2026,Zomato,-666,Debit
+13-01-2026,Spotify,-119,Debit
+15-01-2026,Mutual Fund SIP,-5000,Debit
+18-01-2026,Movie Tickets,-816,Debit
+22-01-2026,Electricity Bill,-1916,Debit
+25-01-2026,Internet Bill,-999,Debit
+01-02-2026,Salary,78000,Credit
+01-02-2026,Rent,-18000,Debit
+02-02-2026,BigBasket,-2654,Debit
+03-02-2026,Swiggy,-304,Debit
+04-02-2026,Uber,-284,Debit
+05-02-2026,Netflix,-649,Debit
+06-02-2026,Amazon,-2454,Debit
+07-02-2026,Petrol,-2654,Debit
+08-02-2026,Starbucks,-504,Debit
+10-02-2026,Shopping Mall,-5754,Debit
+12-02-2026,Zomato,-604,Debit
+13-02-2026,Spotify,-119,Debit
+15-02-2026,Mutual Fund SIP,-5000,Debit
+18-02-2026,Movie Tickets,-754,Debit
+22-02-2026,Electricity Bill,-1854,Debit
+25-02-2026,Internet Bill,-999,Debit
+01-03-2026,Salary,79000,Credit
+01-03-2026,Rent,-18000,Debit
+02-03-2026,BigBasket,-2550,Debit
+03-03-2026,Swiggy,-500,Debit
+04-03-2026,Uber,-180,Debit
+05-03-2026,Netflix,-649,Debit
+06-03-2026,Amazon,-1650,Debit
+07-03-2026,Petrol,-2550,Debit
+08-03-2026,Starbucks,-400,Debit
+10-03-2026,Shopping Mall,-6450,Debit
+12-03-2026,Zomato,-600,Debit
+13-03-2026,Spotify,-119,Debit
+15-03-2026,Mutual Fund SIP,-5000,Debit
+18-03-2026,Movie Tickets,-750,Debit
+22-03-2026,Electricity Bill,-1850,Debit
+25-03-2026,Internet Bill,-999,Debit
+01-04-2026,Salary,79000,Credit
+01-04-2026,Rent,-18000,Debit
+02-04-2026,BigBasket,-2626,Debit
+03-04-2026,Swiggy,-476,Debit
+04-04-2026,Uber,-256,Debit
+05-04-2026,Netflix,-649,Debit
+06-04-2026,Amazon,-2626,Debit
+07-04-2026,Petrol,-2626,Debit
+08-04-2026,Starbucks,-476,Debit
+10-04-2026,Shopping Mall,-4426,Debit
+12-04-2026,Zomato,-676,Debit
+13-04-2026,Spotify,-119,Debit
+15-04-2026,Mutual Fund SIP,-5000,Debit
+18-04-2026,Movie Tickets,-826,Debit
+22-04-2026,Electricity Bill,-1926,Debit
+25-04-2026,Internet Bill,-999,Debit
+01-05-2026,Salary,80000,Credit
+01-05-2026,Rent,-18000,Debit
+02-05-2026,BigBasket,-1910,Debit
+03-05-2026,Swiggy,-460,Debit
+04-05-2026,Uber,-260,Debit
+05-05-2026,Netflix,-649,Debit
+06-05-2026,Amazon,-2110,Debit
+07-05-2026,Petrol,-1910,Debit
+08-05-2026,Starbucks,-360,Debit
+10-05-2026,Shopping Mall,-6410,Debit
+12-05-2026,Zomato,-510,Debit
+13-05-2026,Spotify,-119,Debit
+15-05-2026,Mutual Fund SIP,-5000,Debit
+18-05-2026,Movie Tickets,-1010,Debit
+22-05-2026,Electricity Bill,-2110,Debit
+25-05-2026,Internet Bill,-999,Debit
+01-06-2026,Salary,80000,Credit
+01-06-2026,Rent,-18000,Debit
+02-06-2026,BigBasket,-2154,Debit
+03-06-2026,Swiggy,-454,Debit
+04-06-2026,Uber,-324,Debit
+05-06-2026,Netflix,-649,Debit
+06-06-2026,Amazon,-1354,Debit
+07-06-2026,Petrol,-2154,Debit
+08-06-2026,Starbucks,-304,Debit
+10-06-2026,Shopping Mall,-4154,Debit
+12-06-2026,Zomato,-354,Debit
+13-06-2026,Spotify,-119,Debit
+15-06-2026,Mutual Fund SIP,-5000,Debit
+18-06-2026,Movie Tickets,-854,Debit
+22-06-2026,Electricity Bill,-1954,Debit
+25-06-2026,Internet Bill,-999,Debit
+01-07-2026,Salary,80000,Credit
+01-07-2026,Rent,-18000,Debit
+02-07-2026,BigBasket,-2660,Debit
+03-07-2026,Swiggy,-510,Debit
+04-07-2026,Uber,-290,Debit
+05-07-2026,Netflix,-649,Debit
+06-07-2026,Amazon,-3660,Debit
+07-07-2026,Petrol,-2660,Debit
+08-07-2026,Starbucks,-510,Debit
+10-07-2026,Shopping Mall,-5460,Debit
+12-07-2026,Zomato,-460,Debit
+13-07-2026,Spotify,-119,Debit
+15-07-2026,Mutual Fund SIP,-5000,Debit
+18-07-2026,Movie Tickets,-960,Debit
+22-07-2026,Electricity Bill,-2060,Debit
+25-07-2026,Internet Bill,-999,Debit
+01-08-2026,Salary,80000,Credit
+01-08-2026,Rent,-18000,Debit
+02-08-2026,BigBasket,-2570,Debit
+03-08-2026,Swiggy,-470,Debit
+04-08-2026,Uber,-200,Debit
+05-08-2026,Netflix,-649,Debit
+06-08-2026,Amazon,-1870,Debit
+07-08-2026,Petrol,-2570,Debit
+08-08-2026,Starbucks,-420,Debit
+10-08-2026,Shopping Mall,-4670,Debit
+12-08-2026,Zomato,-670,Debit
+13-08-2026,Spotify,-119,Debit
+15-08-2026,Mutual Fund SIP,-5000,Debit
+18-08-2026,Movie Tickets,-1170,Debit
+22-08-2026,Electricity Bill,-2270,Debit
+25-08-2026,Internet Bill,-999,Debit
+20-03-2026,Medical Expense,-4200,Debit
+17-05-2026,Laptop EMI,-4500,Debit
+26-06-2026,Medical Expense,-3500,Debit
+13-07-2026,Laptop EMI,-4500,Debit
+13-08-2026,Laptop EMI,-4500,Debit
