@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💜 Ledgerwise
+#  Ledgerwise
 ### AI-Powered Personal Finance Advisor
 
 **Understand Your Spending • Detect Financial Risks • Achieve Your Goals**
@@ -112,7 +112,7 @@ python -m streamlit run app/streamlit_app.py
 
 <div align="center">
 
-### 💜 Make Smarter Financial Decisions with Ledgerwise
+###  Make Smarter Financial Decisions with Ledgerwise
 
 **From Transactions to Insights. From Insights to Action.**
 
