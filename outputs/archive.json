@@ -1,0 +1,391 @@
+{
+  "users": {
+    "shreya": {
+      "name": "Shreya",
+      "first_upload": "2026-08-27T07:19:19+00:00",
+      "last_activity": "2026-08-27T07:19:29+00:00",
+      "uploads": [
+        {
+          "filename": "transactions.csv",
+          "size": 4489,
+          "uploaded_at": "2026-08-27T07:19:19+00:00"
+        },
+        {
+          "filename": "transactions.csv",
+          "size": 4489,
+          "uploaded_at": "2026-08-27T07:19:29+00:00"
+        }
+      ],
+      "analyses": [
+        {
+          "analyzed_at": "2026-08-27T07:19:19+00:00",
+          "financial_score": 89,
+          "profile": {
+            "income": 634000.0,
+            "expenses": 355826.0,
+            "savings": 278174.0,
+            "savings_rate": 43.88,
+            "expense_ratio": 56.12
+          },
+          "recommendations": [
+            "Increase monthly goal savings by 25516, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ],
+          "goal_name": "Buy a car",
+          "goal_plan": {
+            "target_amount": 1000000.0,
+            "timeline_months": 36,
+            "current_savings": 2261.58,
+            "required_savings": 27778,
+            "gap": 25516.42,
+            "status": "At Risk"
+          }
+        },
+        {
+          "analyzed_at": "2026-08-27T07:19:29+00:00",
+          "financial_score": 89,
+          "profile": {
+            "income": 634000.0,
+            "expenses": 355826.0,
+            "savings": 278174.0,
+            "savings_rate": 43.88,
+            "expense_ratio": 56.12
+          },
+          "recommendations": [
+            "Increase monthly goal savings by 25516, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ],
+          "goal_name": "Buy a car",
+          "goal_plan": {
+            "target_amount": 1000000.0,
+            "timeline_months": 36,
+            "current_savings": 2261.58,
+            "required_savings": 27778,
+            "gap": 25516.42,
+            "status": "At Risk"
+          }
+        }
+      ],
+      "goals": [
+        {
+          "id": "47f550e9e7554787a5d764d2351e42b4",
+          "name": "Buy a car",
+          "target_amount": 1000000.0,
+          "target_date": "2029-08-11",
+          "priority": "High",
+          "notes": "",
+          "created_at": "2026-08-27",
+          "archived": false,
+          "history": [
+            {
+              "recorded_at": "2026-08-27T07:19:19+00:00",
+              "event": "created"
+            }
+          ]
+        },
+        {
+          "id": "c2a7f8936b5a47629b42b8f663508144",
+          "name": "Buy a car",
+          "target_amount": 1000000.0,
+          "target_date": "2029-08-11",
+          "priority": "High",
+          "notes": "",
+          "created_at": "2026-08-27",
+          "archived": false,
+          "history": [
+            {
+              "recorded_at": "2026-08-27T07:19:29+00:00",
+              "event": "created"
+            }
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "recorded_at": "2026-08-27T07:19:19+00:00",
+          "items": [
+            "Increase monthly goal savings by 25516, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ]
+        },
+        {
+          "recorded_at": "2026-08-27T07:19:29+00:00",
+          "items": [
+            "Increase monthly goal savings by 25516, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ]
+        }
+      ]
+    },
+    "rijo": {
+      "name": "Rijo",
+      "first_upload": "2026-08-27T07:30:32+00:00",
+      "last_activity": "2026-08-27T07:30:32+00:00",
+      "uploads": [
+        {
+          "filename": "transactions.csv",
+          "size": 4489,
+          "uploaded_at": "2026-08-27T07:30:32+00:00"
+        }
+      ],
+      "analyses": [
+        {
+          "analyzed_at": "2026-08-27T07:30:32+00:00",
+          "financial_score": 89,
+          "profile": {
+            "income": 634000.0,
+            "expenses": 355826.0,
+            "savings": 278174.0,
+            "savings_rate": 43.88,
+            "expense_ratio": 56.12
+          },
+          "recommendations": [
+            "Increase monthly goal savings by 25516, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ],
+          "goal_name": "Buy a car",
+          "goal_plan": {
+            "target_amount": 1000000.0,
+            "timeline_months": 36,
+            "current_savings": 2261.58,
+            "required_savings": 27778,
+            "gap": 25516.42,
+            "status": "At Risk"
+          }
+        }
+      ],
+      "goals": [
+        {
+          "id": "b81677777608482487b8c0d449feaff6",
+          "name": "Buy a car",
+          "target_amount": 1000000.0,
+          "target_date": "2029-08-11",
+          "priority": "High",
+          "notes": "",
+          "created_at": "2026-08-27",
+          "archived": false,
+          "history": [
+            {
+              "recorded_at": "2026-08-27T07:30:32+00:00",
+              "event": "created"
+            }
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "recorded_at": "2026-08-27T07:30:32+00:00",
+          "items": [
+            "Increase monthly goal savings by 25516, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ]
+        }
+      ]
+    },
+    "gautham": {
+      "name": "Gautham",
+      "first_upload": "2026-08-27T17:55:04+00:00",
+      "last_activity": "2026-08-27T18:01:28+00:00",
+      "uploads": [
+        {
+          "filename": "transactions.csv",
+          "size": 4489,
+          "uploaded_at": "2026-08-27T17:55:04+00:00"
+        },
+        {
+          "filename": "transactions.csv",
+          "size": 4489,
+          "uploaded_at": "2026-08-27T18:00:22+00:00"
+        },
+        {
+          "filename": "transactions.csv",
+          "size": 4489,
+          "uploaded_at": "2026-08-27T18:01:08+00:00"
+        },
+        {
+          "filename": "transactions.csv",
+          "size": 4489,
+          "uploaded_at": "2026-08-27T18:01:28+00:00"
+        }
+      ],
+      "analyses": [
+        {
+          "analyzed_at": "2026-08-27T17:55:04+00:00",
+          "financial_score": 89,
+          "profile": {
+            "income": 634000.0,
+            "expenses": 355826.0,
+            "savings": 278174.0,
+            "savings_rate": 43.88,
+            "expense_ratio": 56.12
+          },
+          "recommendations": [
+            "Increase monthly goal savings by 52284, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ],
+          "goal_name": "buy a house",
+          "goal_plan": {
+            "target_amount": 3000000.0,
+            "timeline_months": 55,
+            "current_savings": 2261.58,
+            "required_savings": 54546,
+            "gap": 52284.42,
+            "status": "At Risk"
+          }
+        },
+        {
+          "analyzed_at": "2026-08-27T18:00:22+00:00",
+          "financial_score": 89,
+          "profile": {
+            "income": 634000.0,
+            "expenses": 355826.0,
+            "savings": 278174.0,
+            "savings_rate": 43.88,
+            "expense_ratio": 56.12
+          },
+          "recommendations": [
+            "Increase monthly goal savings by 51310, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ],
+          "goal_name": "buy a house",
+          "goal_plan": {
+            "target_amount": 3000000.0,
+            "timeline_months": 56,
+            "current_savings": 2261.58,
+            "required_savings": 53572,
+            "gap": 51310.42,
+            "status": "At Risk"
+          }
+        },
+        {
+          "analyzed_at": "2026-08-27T18:01:08+00:00",
+          "financial_score": 89,
+          "profile": {
+            "income": 634000.0,
+            "expenses": 355826.0,
+            "savings": 278174.0,
+            "savings_rate": 43.88,
+            "expense_ratio": 56.12
+          },
+          "recommendations": [
+            "Increase monthly goal savings by 497738, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ],
+          "goal_name": "emergency fund",
+          "goal_plan": {
+            "target_amount": 500000.0,
+            "timeline_months": 1,
+            "current_savings": 2261.58,
+            "required_savings": 500000,
+            "gap": 497738.42,
+            "status": "At Risk"
+          }
+        },
+        {
+          "analyzed_at": "2026-08-27T18:01:28+00:00",
+          "financial_score": 89,
+          "profile": {
+            "income": 634000.0,
+            "expenses": 355826.0,
+            "savings": 278174.0,
+            "savings_rate": 43.88,
+            "expense_ratio": 56.12
+          },
+          "recommendations": [
+            "Increase monthly goal savings by 51310, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ],
+          "goal_name": "buy a house",
+          "goal_plan": {
+            "target_amount": 3000000.0,
+            "timeline_months": 56,
+            "current_savings": 2261.58,
+            "required_savings": 53572,
+            "gap": 51310.42,
+            "status": "At Risk"
+          }
+        }
+      ],
+      "goals": [
+        {
+          "id": "13727ac8a7444022a3d0dabe6c5e942d",
+          "name": "buy a house",
+          "target_amount": 3000000.0,
+          "target_date": "2031-03-04",
+          "priority": "High",
+          "notes": "",
+          "created_at": "2026-08-27",
+          "archived": false,
+          "history": [
+            {
+              "recorded_at": "2026-08-27T17:55:04+00:00",
+              "event": "created"
+            },
+            {
+              "recorded_at": "2026-08-27T18:00:22+00:00",
+              "event": "updated"
+            },
+            {
+              "recorded_at": "2026-08-27T18:01:08+00:00",
+              "event": "updated"
+            },
+            {
+              "recorded_at": "2026-08-27T18:01:28+00:00",
+              "event": "updated"
+            }
+          ]
+        },
+        {
+          "id": "6a6495623acc4d7fa8e7d37b45ff4a2e",
+          "name": "emergency fund",
+          "target_amount": 500000.0,
+          "target_date": "2026-08-28",
+          "priority": "High",
+          "notes": "",
+          "created_at": "2026-08-27",
+          "archived": false,
+          "history": [
+            {
+              "recorded_at": "2026-08-27T18:01:08+00:00",
+              "event": "created"
+            },
+            {
+              "recorded_at": "2026-08-27T18:01:28+00:00",
+              "event": "updated"
+            }
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "recorded_at": "2026-08-27T17:55:04+00:00",
+          "items": [
+            "Increase monthly goal savings by 52284, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ]
+        },
+        {
+          "recorded_at": "2026-08-27T18:00:22+00:00",
+          "items": [
+            "Increase monthly goal savings by 51310, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ]
+        },
+        {
+          "recorded_at": "2026-08-27T18:01:08+00:00",
+          "items": [
+            "Increase monthly goal savings by 497738, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ]
+        },
+        {
+          "recorded_at": "2026-08-27T18:01:28+00:00",
+          "items": [
+            "Increase monthly goal savings by 51310, or extend the timeline.",
+            "Review recurring subscriptions and cancel services you do not use."
+          ]
+        }
+      ]
+    }
+  }
+}
